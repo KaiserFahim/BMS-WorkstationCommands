@@ -1,0 +1,10 @@
+{
+  "name": "WorkstationCommands",
+  "repo": "BMS-WorkstationCommands",
+  "live": false,
+  "artifact": null,
+  "source_root": "G:\\Github Repos\\WorkstationCommands",
+  "upstream_remote": "https://github.com/KaiserFahim/WorkstationCommands.git",
+  "source_files": [],
+  "scope": "Local Minecraft fork/build source snapshot; upstream licenses retained; no rebuild performed"
+}
